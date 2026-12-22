@@ -21,12 +21,12 @@ I build web applications with React and Node.js, and desktop applications with C
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [E-Commerce](https://github.com/marabehemran/e-commerce-fullstack) | Online store with cart, Stripe checkout and management dashboards | React, Node.js, MongoDB |
-| [ToyCraft 3D](https://github.com/marabehemran/toycraft-3d) | 3D toy assembly game | C++, OpenGL |
 | [Clinic Management](https://github.com/marabehemran/clinic-management-php) | Clinic website for admins, doctors and patients | PHP, MySQL |
 | [Polynomial Calculator](https://github.com/marabehemran/polynomial-calculator-java) | Desktop calculator for polynomials | Java Swing |
 | [Bank System](https://github.com/marabehemran/bank-system-cpp) | Object-oriented console banking application | C++ |
 | [Book Store API](https://github.com/marabehemran/Book-Store-API) | REST API with JWT login and password reset | Node.js, MongoDB |
+| [React Mini Projects](https://github.com/marabehemran/react-mini-projects) | Appointments, question bank and restaurant menu interfaces | React, Tailwind CSS |
 
 ## More
 
-[Woodturning 3D](https://github.com/marabehemran/woodturning-challenge-3d) · [Cats vs Dogs](https://github.com/marabehemran/cats-vs-dogs-ml) · [Tic-Tac-Toe](https://github.com/marabehemran/tic-tac-toe-winforms) · [Pizza Order](https://github.com/marabehemran/pizza-order-winforms) · [React Mini Projects](https://github.com/marabehemran/react-mini-projects) · [Tailwind Pages](https://github.com/marabehemran/tailwind-landing-pages) · [HTML & CSS Pages](https://github.com/marabehemran/html-css-landing-pages) · [C++ Console Games](https://github.com/marabehemran/cpp-console-games) · [OS Scheduling](https://github.com/marabehemran/os-scheduling-java)
+[ToyCraft 3D](https://github.com/marabehemran/toycraft-3d) · [Woodturning 3D](https://github.com/marabehemran/woodturning-challenge-3d) · [Cats vs Dogs](https://github.com/marabehemran/cats-vs-dogs-ml) · [Tic-Tac-Toe](https://github.com/marabehemran/tic-tac-toe-winforms) · [Pizza Order](https://github.com/marabehemran/pizza-order-winforms) · [Tailwind Pages](https://github.com/marabehemran/tailwind-landing-pages) · [HTML & CSS Pages](https://github.com/marabehemran/html-css-landing-pages) · [C++ Console Games](https://github.com/marabehemran/cpp-console-games) · [OS Scheduling](https://github.com/marabehemran/os-scheduling-java)
